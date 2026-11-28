@@ -1,6 +1,11 @@
 .site-main { background: #fff; }
+
+/* O arquivo do logo já contém o contorno oval vermelho. */
+.logo.logo-imagem { border: 0; background: transparent; }
+.logo.logo-imagem img { object-fit: contain; }
+
 .content-panel { max-width: 1140px; padding: 14px 0 82px; }
-.hero-image { width: 100%; height: clamp(190px, 28vw, 320px); object-fit: cover; }
+.hero-image { display: block; width: 100%; height: auto; }
 .mini-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin: 14px 5px 15px; }
 .mini-gallery img { width: 100%; height: 108px; object-fit: cover; }
 .catalog-section { margin-top: 16px; padding: 0 4px 19px; border-top: 1px solid #777; }
@@ -21,7 +26,6 @@
 @media (min-width: 992px) { .products-row > div { max-width: 25%; } }
 @media (max-width: 767.98px) {
   .content-panel { padding: 12px 12px 50px; }
-  .hero-image { height: clamp(160px, 36vw, 240px); }
   .mini-gallery { gap: 12px; }
   .mini-gallery img { height: 86px; }
   .catalog-section { padding-right: 0; padding-left: 0; }

@@ -1,0 +1,110 @@
+.site-main { background: #fff; }
+
+/* O arquivo do logo já contém o contorno oval vermelho. */
+.logo.logo-imagem {
+  border: 0;
+  background: transparent;
+}
+
+.logo.logo-imagem img { object-fit: contain; }
+
+.grid-content {
+  max-width: 1140px;
+  padding: 28px 12px 54px;
+}
+
+.catalog-section > h1,
+.catalog-section > h2 {
+  margin: 0 0 32px;
+  color: var(--azul-texto);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.course-grid {
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 1.5rem;
+  justify-content: center;
+  padding: 0 4px;
+}
+
+.course-grid > div { display: flex; }
+
+.course-card {
+  overflow: hidden;
+  border-color: var(--borda);
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.course-card > .card-img-top {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.course-card .card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 12px 16px 16px;
+}
+
+.course-card .card-title {
+  margin: 0 0 4px;
+  color: #24272c;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.course-card .card-subtitle {
+  margin: 0 0 6px;
+  color: #707781;
+  font-size: .875rem;
+}
+
+.course-card .card-text {
+  margin: 0 0 16px;
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+.course-card .btn-primary {
+  padding: 7px 12px;
+  border-color: var(--azul-pentel);
+  background-color: var(--azul-pentel);
+}
+
+.course-card .btn-primary:hover,
+.course-card .btn-primary:focus-visible {
+  border-color: #202f7a;
+  background-color: #202f7a;
+}
+
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: auto;
+  padding-top: 36px;
+}
+
+.card-links a {
+  color: var(--azul-texto);
+  text-decoration: underline;
+}
+
+.artist-section { margin-top: 64px; }
+
+.artist-section > h2 { margin-bottom: 32px; }
+
+@media (max-width: 575.98px) {
+  .grid-content { padding: 24px 12px 40px; }
+  .catalog-section > h1,
+  .catalog-section > h2 { margin-bottom: 24px; }
+  .course-grid { padding: 0; }
+  .artist-section { margin-top: 44px; }
+  .card-links { padding-top: 24px; }
+}

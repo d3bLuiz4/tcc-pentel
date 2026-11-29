@@ -18,7 +18,8 @@
 
 .department-section > h1 {
   margin: 0 0 34px;
-  color: var(--azul-texto);
+  color: white;
+  background-color: var(--azul-texto);
   font-size: 1.25rem;
   font-weight: 500;
   line-height: 1.3;
